@@ -6,7 +6,7 @@
 
 ## Prototype
 
-Figma Make prototype: [PASTE YOUR FIGMA PROTOTYPE LINK HERE]
+Figma Make prototype: [https://www.figma.com/make/vKZ1s29USUpbxTHD6g8mLf/Cloud-Security-Triage?p=f&t=3XNqDwKkXH5dsppZ-0]
 
 ## Screens Included
 
